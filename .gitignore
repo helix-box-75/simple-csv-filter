@@ -1,0 +1,12 @@
+# helix-box-75 local ignores (41c7e6)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+.coverage
+*.log
